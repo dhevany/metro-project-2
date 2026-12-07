@@ -1,0 +1,6 @@
+aws_region           = "ca-central-1"
+dynamodb_lambda_name = "ProcessDynamoDB"
+app2_bucket_name     = "your-existing-app2-bucket"
+s3_lambda_role_name  = "your-existing-iam-2-lambda-role"
+glue_lambda_role_name = "your-existing-iam-3-lambda-role"
+glue_job_name         = "your-existing-glue-job"
